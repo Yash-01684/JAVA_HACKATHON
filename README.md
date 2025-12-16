@@ -10,7 +10,7 @@ This is a **fully automated, production-ready** Java-based data analysis toolkit
 
 ### Interactive Mode (Recommended)
 ```bash
-cd /Users/deepandee/Desktop/PCT_JAVA_HACKATHON
+cd C:\Users\pctch\temp_pct
 java com.toolkit.Main
 ```
 
@@ -18,7 +18,7 @@ java com.toolkit.Main
 ```
 1. Select operation (1-3) or 4 to exit
 2. Enter columns (comma-separated): col1, col2, col3
-3. View results & auto-saved to analysis.txt
+3. View results & auto-saved to C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ### Command-Line Mode
@@ -112,7 +112,7 @@ col3                      |              45.0000
 ============================================================
 ```
 
-### File Output (analysis.txt)
+### File Output (C:\Users\pctch\temp_pct\analysis.txt)
 ```
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║ OPERATION: SUM | 2025-12-16 11:08:01                                         ║
@@ -150,7 +150,7 @@ See [TEST_REPORT.md](TEST_REPORT.md) for detailed results.
 ```
 $ java com.toolkit.Main
 
-Dataset loaded successfully from dataset.csv
+Dataset loaded successfully from C:\Users\pctch\temp_pct\dataset.csv
 Available columns: col1, col2, col3
 
 ==================================================
@@ -175,7 +175,7 @@ col2                      |              40.0000
 col3                      |              45.0000
 ============================================================
 
-Results appended to analysis.txt
+Results appended to C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ### Batch Automation
@@ -232,7 +232,7 @@ javac -d . src/main/java/com/toolkit/**/*.java
 
 ## 🎓 Data Format
 
-**Input: dataset.csv**
+**Input: C:\Users\pctch\temp_pct\dataset.csv**
 ```csv
 col1,col2,col3
 1.0,2.0,3.0

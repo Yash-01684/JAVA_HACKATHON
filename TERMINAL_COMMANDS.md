@@ -4,7 +4,7 @@
 
 ### Step 1: Navigate to Project Directory
 ```bash
-cd /Users/deepandee/Desktop/PCT_JAVA_HACKATHON
+cd C:\Users\pctch\temp_pct
 ```
 
 ### Step 2: Compile the Code
@@ -26,17 +26,17 @@ java com.toolkit.Main
 ```
 
 **What happens:**
-1. The program loads `dataset.csv` automatically
+1. The program loads `C:\Users\pctch\temp_pct\dataset.csv` automatically
 2. A menu appears with 7 operations
 3. You select an operation by typing a number (1-7)
 4. You enter column names when prompted
-5. Results are displayed and saved to `analysis.txt`
+5. Results are displayed and saved to `C:\Users\pctch\temp_pct\analysis.txt`
 
 **Example Session:**
 ```
 $ java com.toolkit.Main
 
-Dataset loaded successfully from dataset.csv
+Dataset loaded successfully from C:\Users\pctch\temp_pct\dataset.csv
 Available columns: col1, col2, col3
 
 ==================================================
@@ -56,7 +56,7 @@ Select operation (1-7) or 8 to exit: 1
 Enter columns to analyze (comma-separated): col1, col2, col3
 
 [Results displayed...]
-Results appended to analysis.txt
+Results appended to C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ---
@@ -229,7 +229,7 @@ java com.toolkit.Main regression col1 col2
 ### Example 4: View Results
 ```bash
 # View all analysis results
-cat analysis.txt
+cat C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ---
@@ -244,12 +244,12 @@ Available columns: col1, col2, col3
 
 ### View Your Input Data
 ```bash
-cat dataset.csv
+cat C:\Users\pctch\temp_pct\dataset.csv
 ```
 
 ### View Analysis Results
 ```bash
-cat analysis.txt
+cat C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ---
@@ -303,7 +303,7 @@ java com.toolkit.Main correlation col1
    - Easiest way to learn!
 
 2. **Check Your Data First**
-   - View `dataset.csv` to see column names
+   - View `C:\Users\pctch\temp_pct\dataset.csv` to see column names
    - Make sure your data has numbers (not text)
 
 3. **Single vs Multiple Columns**
@@ -311,7 +311,7 @@ java com.toolkit.Main correlation col1
    - Operations 5-7: Must use exactly 2 columns
 
 4. **Results Are Saved Automatically**
-   - All results go to `analysis.txt`
+   - All results go to `C:\Users\pctch\temp_pct\analysis.txt`
    - Previous results are kept (not overwritten)
 
 5. **Column Names Matter**
@@ -326,7 +326,7 @@ java com.toolkit.Main correlation col1
 Save this as `analyze_all.sh`:
 ```bash
 #!/bin/bash
-cd /Users/deepandee/Desktop/PCT_JAVA_HACKATHON
+cd C:\Users\pctch\temp_pct
 java com.toolkit.Main sum col1 col2 col3
 java com.toolkit.Main avg col1 col2 col3
 java com.toolkit.Main variance col1 col2 col3
@@ -334,7 +334,7 @@ java com.toolkit.Main filter col1 col2 col3
 java com.toolkit.Main correlation col1 col2
 java com.toolkit.Main covariance col1 col2
 java com.toolkit.Main regression col1 col2
-cat analysis.txt
+cat C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 Make it executable and run:
@@ -349,7 +349,7 @@ chmod +x analyze_all.sh
 
 - **Interactive Mode:** Best for learning and exploring
 - **Command Mode:** Best for automation and scripts
-- **View Results:** `cat analysis.txt` to see all saved results
+- **View Results:** `cat C:\Users\pctch\temp_pct\analysis.txt` to see all saved results
 
 ---
 
@@ -365,8 +365,8 @@ java com.toolkit.Main
 
 # 3. Select option 1 (Sum)
 # 4. Enter: col1, col2, col3
-# 5. View results in analysis.txt
-cat analysis.txt
+# 5. View results in C:\Users\pctch\temp_pct\analysis.txt
+cat C:\Users\pctch\temp_pct\analysis.txt
 ```
 
 ---

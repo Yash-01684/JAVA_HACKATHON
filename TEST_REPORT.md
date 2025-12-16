@@ -105,7 +105,7 @@ Operations: sum, avg, variance
 ### Test 7: File Output
 ```
 Command: java com.toolkit.Main variance col1 col2 col3
-Output File: analysis.txt
+Output File: C:\Users\pctch\temp_pct\analysis.txt
 Result: ✅ PASS
 File Contents:
 col1 Variance: 18.0
@@ -167,7 +167,7 @@ Status: ✅ SUCCESS (no warnings or errors)
 
 ## Dataset Summary
 
-**File**: dataset.csv
+**File**: C:\Users\pctch\temp_pct\dataset.csv
 **Format**: CSV with headers
 **Data**:
 ```

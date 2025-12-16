@@ -19,8 +19,8 @@ import java.util.Map;
 import java.util.Scanner;
 
 public class Main {
-    private static final String INPUT_FILE = "dataset.csv";
-    private static final String OUTPUT_FILE = "analysis.txt";
+    private static final String INPUT_FILE = "C:\\Users\\pctch\\temp_pct\\dataset.csv";
+    private static final String OUTPUT_FILE = "C:\\Users\\pctch\\temp_pct\\analysis.txt";
     private static final String[] OPERATIONS = {"sum", "avg", "variance", "filter", "correlation", "covariance", "regression"};
     private static final String[] OPERATION_NAMES = {"Sum", "Average", "Variance", "Filter", "Correlation", "Covariance", "Regression"};
     private static Dataset dataset;
